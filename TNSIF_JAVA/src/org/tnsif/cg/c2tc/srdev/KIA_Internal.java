@@ -1,4 +1,4 @@
-package or.tnsif.cg.c2tc.srdev;
+package org.tnsif.cg.c2tc.srdev;
 public class KIA_Internal {
 
 	public static void main(String[] args) {
