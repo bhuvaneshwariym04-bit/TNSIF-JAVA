@@ -28,6 +28,7 @@ public class UsingEncapsulation {
 	public static void main(String[] args) {
 		Employee1 emp= new Employee1();
 		emp.setName("Bhuvana");
+		
 		emp.setEmployeeid(23);
 		emp.setSlary(24000);
 		System.out.println("Employee Name: "+ emp.getName());
