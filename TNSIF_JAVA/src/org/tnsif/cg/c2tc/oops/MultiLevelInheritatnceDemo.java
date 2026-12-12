@@ -21,6 +21,7 @@ package org.tnsif.cg.c2tc.oops;
  }
 public class MultiLevelInheritatnceDemo {
 
+	 
 	public static void main(String[] args) {
 		HomeLoanAmount obj=new HomeLoanAmount();
 		obj.checkBalance();

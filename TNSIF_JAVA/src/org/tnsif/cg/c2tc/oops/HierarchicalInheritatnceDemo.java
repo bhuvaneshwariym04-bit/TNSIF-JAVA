@@ -1,3 +1,4 @@
+
 package org.tnsif.cg.c2tc.oops;
 class BankAccount2{
 	double balance=20000;

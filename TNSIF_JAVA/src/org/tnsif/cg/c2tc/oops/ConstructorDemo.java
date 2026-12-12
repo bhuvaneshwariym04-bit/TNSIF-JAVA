@@ -1,5 +1,7 @@
+
 package org.tnsif.cg.c2tc.oops;
-class PUBGPlayer{
+class PUBGPlayer
+{
 	int playerID;
 	String playerName;
 	String playerType;
@@ -10,7 +12,7 @@ class PUBGPlayer{
 		this.playerID=playerID;
 		this. playerName = playerName;
 		this.playerType = playerType;
-		this. health = health;
+		this.health = health;
 	}
 	void displayPlayer() {
 		System.out.println("PlayerID:"+playerID);
