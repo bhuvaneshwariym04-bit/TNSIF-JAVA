@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.supper_this_instanceofDemo;
+package org.tnsif.cg.c2tc.super_this_instanceofDemo;
 class Patient{
 	double consulationFee=500;
 }
