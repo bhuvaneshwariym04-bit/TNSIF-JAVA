@@ -6,7 +6,8 @@ abstract class ATM
 		System.out.println("Welcome to ATM");
 	}
 	abstract void insertCard();
-	abstract void enterPin();
+	abstract
+	void enterPin();
 	abstract void withDraw();
 	abstract void checkBlance();
 }
