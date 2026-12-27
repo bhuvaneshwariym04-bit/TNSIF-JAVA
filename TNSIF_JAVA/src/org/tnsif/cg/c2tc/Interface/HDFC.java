@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.InterfaceDEmo;
+package org.tnsif.cg.c2tc.Interface;
 
 public class HDFC implements Bank
 {

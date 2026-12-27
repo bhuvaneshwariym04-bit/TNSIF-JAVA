@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.FinalKeyWordDemonstration;
+package org.tnsif.cg.c2tc.finalkeyworddemonstration;
 
 
 
